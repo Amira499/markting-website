@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: 250 20% 96%;
+    --foreground: 250 40% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 250 40% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 250 40% 10%;
+    --primary: 250 60% 31%;
+    --primary-foreground: 250 20% 98%;
+    --secondary: 250 20% 90%;
+    --secondary-foreground: 250 60% 31%;
+    --muted: 250 10% 90%;
+    --muted-foreground: 250 10% 40%;
+    --accent: 220 80% 65%;
+    --accent-foreground: 220 10% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 250 20% 85%;
+    --input: 250 20% 85%;
+    --ring: 250 60% 31%;
+    --radius: 0.75rem;
+    --chart-1: 250 60% 31%;
+    --chart-2: 220 80% 65%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+  .dark {
+    --background: 250 40% 5%;
+    --foreground: 250 20% 98%;
+    --card: 250 40% 8%;
+    --card-foreground: 250 20% 98%;
+    --popover: 250 40% 8%;
+    --popover-foreground: 250 20% 98%;
+    --primary: 250 60% 50%;
+    --primary-foreground: 250 40% 10%;
+    --secondary: 250 30% 15%;
+    --secondary-foreground: 250 60% 80%;
+    --muted: 250 30% 15%;
+    --muted-foreground: 250 10% 60%;
+    --accent: 220 80% 65%;
+    --accent-foreground: 220 10% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 250 30% 20%;
+    --input: 250 30% 20%;
+    --ring: 250 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.chat-bubble-user {
+  @apply bg-primary text-primary-foreground rounded-2xl rounded-tr-none px-4 py-3 shadow-md;
+}
+
+.chat-bubble-ai {
+  @apply bg-card text-card-foreground border rounded-2xl rounded-tl-none px-4 py-3 shadow-sm;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-message {
+  animation: slideIn 0.3s ease-out forwards;
+}

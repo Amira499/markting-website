@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "market-muse-avatar",
+      "description": "Abstract indigo marketing strategy visualization",
+      "imageUrl": "https://picsum.photos/seed/marketmuse/200/200",
+      "imageHint": "marketing strategy"
+    }
+  ]
+}
